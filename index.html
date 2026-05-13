@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiikawa World ✨</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="intro-screen" aria-hidden="true">
+    <div id="intro-bg-circles">
+      <span class="circle c1"></span>
+      <span class="circle c2"></span>
+      <span class="circle c3"></span>
+    </div>
+
+    <div id="usagi-wrapper">
+
+      <div id="usagi-char">
+        <svg id="usagi-svg" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" aria-label="Usagi">
+          <!-- Ears -->
+          <ellipse cx="65" cy="60" rx="22" ry="52" fill="#f5edc8" stroke="#1a1a1a" stroke-width="4"/>
+          <ellipse cx="135" cy="60" rx="22" ry="52" fill="#f5edc8" stroke="#1a1a1a" stroke-width="4"/>
+          <ellipse cx="65" cy="62" rx="11" ry="38" fill="#f0a8b8"/>
+          <ellipse cx="135" cy="62" rx="11" ry="38" fill="#f0a8b8"/>
+
+          <!-- Head -->
+          <ellipse cx="100" cy="130" rx="68" ry="64" fill="#f5edc8" stroke="#1a1a1a" stroke-width="4"/>
+
+          <!-- Eyes -->
+          <ellipse cx="78" cy="120" rx="10" ry="12" fill="#2d2d2d"/>
+          <ellipse cx="122" cy="120" rx="10" ry="12" fill="#2d2d2d"/>
+          <circle cx="82" cy="116" r="3.5" fill="#fff"/>
+          <circle cx="126" cy="116" r="3.5" fill="#fff"/>
+
+          <!-- Blush -->
+          <ellipse cx="62" cy="138" rx="14" ry="8" fill="#f0a8b8" opacity="0.8"/>
+          <ellipse cx="138" cy="138" rx="14" ry="8" fill="#f0a8b8" opacity="0.8"/>
+
+          <!-- Nose & mouth -->
+          <path d="M93 150 Q100 160 107 150" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+          <!-- Body -->
+          <ellipse cx="100" cy="215" rx="52" ry="42" fill="#f5edc8" stroke="#1a1a1a" stroke-width="4"/>
+
+          <!-- Arms -->
+          <ellipse cx="52" cy="208" rx="16" ry="26" fill="#f5edc8" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(-20 52 208)"/>
+          <ellipse cx="148" cy="208" rx="16" ry="26" fill="#f5edc8" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(20 148 208)"/>
+
+          <!-- Belly dot -->
+          <ellipse cx="100" cy="222" rx="22" ry="18" fill="#f0a8b8" stroke="#1a1a1a" stroke-width="1.5"/>
+        </svg>
+
+        <div id="usagi-sparkles">
+          <span class="sp sp1">✨</span>
+          <span class="sp sp2">🌸</span>
+          <span class="sp sp3">⭐</span>
+          <span class="sp sp4">💫</span>
+          <span class="sp sp5">🌟</span>
+        </div>
+      </div>
+
+      <p id="intro-text">Welcome, kawaii friend (´｡• ω •｡)! ✨</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       🍔 HAMBURGER + SIDEBAR
+  ══════════════════════════════════════════ -->
+
+  <button id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div id="sidebar-overlay" aria-hidden="true"></div>
+
+  <aside id="sidebar" aria-label="Character navigation">
+    <button id="sidebar-close" aria-label="Close menu">✕</button>
+
+    <div id="sidebar-header">
+      <p class="sidebar-title">🌸 Characters</p>
+    </div>
+
+    <nav id="sidebar-nav">
+      <!-- JS will populate these -->
+    </nav>
+  </aside>
+
+  <!-- ══════════════════════════════════════════
+       🌸 MAIN CONTENT
+  ══════════════════════════════════════════ -->
+
+  <main id="main-content" aria-label="Main content">
+
+    <!-- HERO -->
+    <header id="hero">
+
+      <div id="hero-deco">
+        <span class="deco-star s1">⭐</span>
+        <span class="deco-star s2">🌸</span>
+        <span class="deco-star s3">✨</span>
+        <span class="deco-star s4">💫</span>
+        <span class="deco-star s5">🌟</span>
+      </div>
+
+      <div id="hero-content">
+        <div id="hero-logo">
+          <span class="logo-kanji">ちいかわ</span>
+          <h1 class="logo-main">CHIIKAWA</h1>
+          <span class="logo-sub">Something Small and Cute</span>
+        </div>
+
+        <p id="hero-desc">
+          A tiny, adorable world full of emotions.<br>
+          Welcome to the Chiikawa universe! 🐾
+        </p>
+
+        <a href="#characters" class="btn-primary scroll-link">
+          Meet the characters!
+        </a>
+      </div>
+
+      <div id="hero-bubbles">
+        <span class="bub bub1"></span>
+        <span class="bub bub2"></span>
+        <span class="bub bub3"></span>
+      </div>
+
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section reveal">
+
+      <div class="section-inner glass-card">
+
+        <h2 class="section-title">
+          What is Chiikawa? <span class="emoji-spin">🌸</span>
+        </h2>
+
+        <p class="section-text">
+          <strong>Chiikawa</strong> (ちいかわ なんか小さくてかわいいやつ) is a Japanese manga and anime created by <strong>Nagano</strong>. It follows the adorable adventures of tiny creatures in a world filled with magic, emotions, and heartwarming everyday moments.
+        </p>
+
+        <div id="about-stats">
+
+          <div class="stat-card">
+            <span class="stat-icon">📆</span>
+            <span class="stat-num">2020</span>
+            <span class="stat-label">Started</span>
+          </div>
+
+          <div class="stat-card">
+            <img src="pencill.png" class="stat-icon" alt="Author"/>
+            <span class="stat-num">Nagano</span>
+            <span class="stat-label">Creator</span>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-icon">🌍</span>
+            <span class="stat-num">Global</span>
+            <span class="stat-label">Fans</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARACTERS SECTION -->
+    <section id="characters" class="section">
+
+      <h2 class="section-title centered reveal">
+        Characters 🐾
+      </h2>
+
+      <p class="section-subtitle centered reveal">
+        Click on a character to learn more ✨
+      </p>
+
+      <div id="characters-grid">
+        <!-- Cards injected by JS -->
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       🪟 CHARACTER MODAL
+  ══════════════════════════════════════════ -->
+
+  <div id="modal-overlay"
+       aria-hidden="true"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="modal-name">
+
+    <div id="modal-box">
+
+      <button id="modal-close" aria-label="Close">
+        ✕
+      </button>
+
+      <div id="modal-img-wrap">
+        <div id="modal-img-char"></div>
+      </div>
+
+      <div id="modal-body">
+
+        <h2 id="modal-name"></h2>
+
+        <div id="modal-tags"></div>
+
+        <div class="modal-section">
+          <h3>🌸 Personality</h3>
+          <p id="modal-personality"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3>🍡 Favorite food</h3>
+          <p id="modal-food"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3>✨ Fun facts</h3>
+          <ul id="modal-facts"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h3>📅 First appearance</h3>
+          <p id="modal-debut"></p>
+        </div>
+
+        <div class="modal-section">
+          <h3>💬 Iconic quotes</h3>
+          <div id="modal-quotes"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       🦶 FOOTER
+  ══════════════════════════════════════════ -->
+
+  <footer id="site-footer" class="reveal">
+
+    <div id="footer-inner">
+
+      <div id="footer-logo">
+        <span class="footer-kanji">ちいかわ</span>
+        <span class="footer-brand">CHIIKAWA WORLD</span>
+        <p class="footer-tagline">Something Small and Cute 🌸</p>
+      </div>
+
+      <div id="footer-social">
+
+        <a href="https://x.com/ngnchiikawa?lang=es"
+           class="social-btn"
+           target="_blank"
+           aria-label="Twitter/X">
+
+          <span class="social-icon">𝕏</span>
+          <span>@ngnchiikawa</span>
+        </a>
+
+        <a href=""
+           class="social-btn"
+           target="_blank"
+           aria-label="Marketplace">
+
+          <span class="social-icon">🛒</span>
+          <span>chiikawa.market</span>
+        </a>
+
+        <a href="https://open.spotify.com/user/31ee7lpzabdzc52bjfjgbbo6sf3i?si=d92bb6723c3c49b9"
+           class="social-btn"
+           target="_blank"
+           aria-label="Spotify">
+
+          <span class="social-icon">🎵</span>
+          <span>chiikawa.spotify</span>
+        </a>
+
+        <a href="https://www.youtube.com/@%E3%82%81%E3%81%96%E3%81%BE%E3%81%97%E3%83%86%E3%83%AC%E3%83%93%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB"
+           class="social-btn"
+           target="_blank"
+           aria-label="YouTube">
+
+          <span class="social-icon">▶</span>
+          <span>ChiikawaYT</span>
+        </a>
+
+      </div>
+
+      <div id="footer-bottom">
+        <p>Made with 💗 by fans · Unofficial · All rights belong to Nagano</p>
+        <p class="footer-small">かわいい</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
